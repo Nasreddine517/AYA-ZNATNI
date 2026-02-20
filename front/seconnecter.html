@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Se connecter - WEBSPORT</title>
+	<link rel="stylesheet" href="seconnecter.css">
+</head>
+<body>
+	<div class="login-container">
+		<form class="login-form" id="loginForm">
+			<h2>Connexion</h2>
+			<label for="email">Email</label>
+			<input type="email" id="email" name="email" required placeholder="Votre email">
+
+			<label for="password">Mot de passe</label>
+			<input type="password" id="password" name="password" required placeholder="Votre mot de passe">
+
+			<button type="submit" class="btn-confirm">Confirmer</button>
+			<a href="creerprofile.html" class="btn-create">Créer un profil</a>
+			<div id="loginMessage" class="message" style="display:none;"></div>
+		</form>
+	</div>
+</body>
+<script src="auth-check.js"></script>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créer un profil - WEBSPORT</title>
+    <link rel="stylesheet" href="creerprofile.css">
+</head>
+<body>
+    <div class="register-container">
+        <form class="register-form" id="registerForm">
+            <h2>Créer un profil</h2>
+            <label for="fullName">Nom complet</label>
+            <input type="text" id="fullName" name="fullName" required placeholder="Votre nom complet">
+
+            <label for="registerEmail">Email</label>
+            <input type="email" id="registerEmail" name="registerEmail" required placeholder="Votre email">
+
+            <label for="registerPassword">Mot de passe</label>
+            <input type="password" id="registerPassword" name="registerPassword" required placeholder="Créer un mot de passe">
+
+            <label for="confirmPassword">Confirmer le mot de passe</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirmez le mot de passe">
+
+            <div class="terms">
+                <input type="checkbox" id="acceptTerms" name="acceptTerms" required>
+                <label for="acceptTerms">J'accepte les <a href="#">conditions générales d'utilisation</a></label>
+            </div>
+
+            <button type="submit" class="btn-register">Créer mon compte</button>
+            <div id="registerMessage" class="message" style="display:none;"></div>
+        </form>
+    </div>
+    <script src="auth-check.js"></script>
+</body>
+</html>
